@@ -1,0 +1,6 @@
+{
+  "name": "In-N-Out Burger - Fresh & Legendary",
+  "description": "A high-converting, visually stunning landing page for In-N-Out Burger featuring their iconic menu, secret menu, and quality promise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

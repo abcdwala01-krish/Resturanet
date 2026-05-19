@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-bebas: "Bebas Neue", cursive;
+  --font-lato: "Lato", sans-serif;
+  
+  --color-brand-red: #DA291C;
+  --color-brand-yellow: #FFC72C;
+  --color-brand-cream: #FFF8F0;
+  --color-brand-charcoal: #1A1A1A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-outline-yellow {
+    -webkit-text-stroke: 1px var(--color-brand-yellow);
+  }
+}
